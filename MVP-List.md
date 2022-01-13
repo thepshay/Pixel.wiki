@@ -20,4 +20,4 @@
 ### 7. Production README
 
 ### Bonus
-- Add User Review 
+- Add wishlist
