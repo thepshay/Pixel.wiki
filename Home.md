@@ -2,4 +2,5 @@ Welcome to the Pixel wiki!
 
 * [MVP List](https://github.com/thepshay/Pixel/wiki/MVP-List)
 * [Schema](https://github.com/thepshay/Pixel/wiki/Schema)
+* [Routes](https://github.com/thepshay/Pixel/wiki/Routes)
 
