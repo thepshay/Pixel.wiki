@@ -1,5 +1,5 @@
 - `/`
-- `/game`
-- `/cart`
-- `login`
-- `/library`
+- `/game/:game_id`
+- `/user/cart`
+- `/login`
+- `/user/library`
