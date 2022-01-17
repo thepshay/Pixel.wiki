@@ -12,7 +12,7 @@
 - `GET /api/cart` - returns the current user's cart
 - `PATCH /api/cart` - edit items in current user's cart
 
-### 'Review'
+### `review`
 - `GET /api/games/game_id/reviews/` - return all review for specific game
 - `POST /api/reviews/` - current user create new review
 - `PATCH /api/reviews/` - current user update own review
