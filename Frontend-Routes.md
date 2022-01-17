@@ -1,1 +1,5 @@
-bleh
+- `/`
+- `/game`
+- `/cart`
+- `login`
+- `/library`
