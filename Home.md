@@ -4,3 +4,4 @@ Welcome to the Pixel wiki!
 * [Schema](https://github.com/thepshay/Pixel/wiki/Schema)
 * [Backend Routes](https://github.com/thepshay/Pixel/wiki/Routes)
 * [Frontend Routes](https://github.com/thepshay/Pixel/wiki/Frontend-Routes)
+* [Sample State](https://github.com/thepshay/Pixel/wiki/Sample-State)
