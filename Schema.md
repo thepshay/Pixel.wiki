@@ -2,7 +2,7 @@
 `users`
 ------
 | column name| data type| details|
-| ------------- |-------------| -----:|
+| ------------- |-------------| -----|
 | id| integer |not null, primary key|
 | username| string |not null, indexed|
 | password_digest | string |not null|
@@ -11,7 +11,7 @@
 `games`
 ------
 | column name| data type| details|
-| ------------- |-------------| -----:|
+| ------------- |-------------| -----|
 | id| integer |not null, primary key|
 | name| string|not null|
 | price| float|not null|
@@ -23,7 +23,7 @@
 `game_library`
 ------
 | column name| data type| details|
-| ------------- |-------------| -----:|
+| ------------- |-------------| -----|
 | id| integer |not null, primary key|
 | user_id| integer |not null, foreign key|
 | game_id| integer |not null, foreign key|
@@ -31,7 +31,7 @@
 `cart`
 ------
 | column name| data type| details|
-| ------------- |-------------| -----:|
+| ------------- |-------------| -----|
 | id| integer |not null, primary key|
 | user_id| integer |not null, foreign key|
 | game_id| integer |not null, foreign key|
@@ -39,7 +39,7 @@
 `reviews`
 ------
 | column name| data type| details|
-| ------------- |-------------| -----:|
+| ------------- |-------------| -----|
 | id| integer |not null, primary key|
 | user_id| integer |not null, foreign key|
 | game_id| integer |not null, foreign key|
