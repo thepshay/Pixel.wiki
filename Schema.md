@@ -17,7 +17,7 @@
 ------
 | column name| data type| details|
 | ------------- |-------------| -----|
-| `id| integer |not null, primary key|
+| `id`| integer |not null, primary key|
 | `name`| string|not null|
 | `price`| float|not null|
 | `genre_1`| text|not null|
