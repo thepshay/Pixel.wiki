@@ -1,3 +1,5 @@
+Link to Pixel
+
 ### 1. Hosting to Heroku
 ### 2. New account creation, login, and guest/demo login
 - Users can sign up, sign in, log out
