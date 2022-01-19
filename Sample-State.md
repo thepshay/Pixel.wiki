@@ -2,7 +2,7 @@
 
 {
   entities: {
-    display_games: {
+    displayGames: {
       1: {
         id: 1,
         name: 'game 1',
@@ -45,8 +45,8 @@
     review: {
       1: {
         id: 1,
-        user_id: 1,
-        game_id: 1,
+        userId: 1,
+        gameId: 1,
         recommend: true,
         description: 'description 1'
       }
