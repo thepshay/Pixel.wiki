@@ -3,7 +3,7 @@
   * GameCarousel
   * GameList
   * Footer
-- `/game/:game_id`
+- `/game/:gameId`
   * GameDisplay
   * GameInfo
   * ReviewList
