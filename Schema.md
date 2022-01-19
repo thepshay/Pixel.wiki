@@ -56,7 +56,7 @@
 ------
 | column name| data type| details|
 | ------------- |-------------| -----|
-| `id| integer |not null, primary key|
+| `id`| integer |not null, primary key|
 | `user_id`| integer |not null, foreign key|
 | `game_id`| integer |not null, foreign key|
 | `recommend`| boolean|not null|
