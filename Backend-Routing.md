@@ -6,7 +6,8 @@
 - `POST /api/users` - sign up
 
 ### `games`
-- `GET /api/game/:game_id` - returns the game details page
+- `GET /api/games` - returns all games
+- `GET /api/games/:game_id` - returns the game details page
 
 ### `cart`
 - `GET /api/cart` - returns the current user's cart
