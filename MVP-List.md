@@ -13,8 +13,11 @@
 - Users can purchase games from cart
 - Only accessible to logged in users
 ### 5. Review (2 days)
-- User can leave reviews on games that they own
-- User can view other user's reviews
+- Uses CRUD operations
+  * Current user can create new review
+  * Users can read other user's reviews
+  * Current user can update own reviews
+  * Current user can delete own reviews
 ### 6. Profile (2 days)
 - Users profile will display games they have purchased.
 ### 7. Production README (< 1 day)
