@@ -1,17 +1,19 @@
 - `/`
-  * Header
-  * GameCarousel
-  * GameList
-  * Footer
+  * `Header`
+  * `GameCarousel`
+  * `GameList`
+  * `Footer`
 - `/game/:gameId`
-  * GameDisplay
-  * GameInfo
-  * ReviewList
+  * `GameDisplay`
+  * `AboutGame`
+  * `ReviewList`
 - `/user/cart`
-  * CartList
+  * `CartList`
+- `/user/cart/:genre`
+  * `GenreGamesIndex`
 - `/login`
-  * SessionForm
+  * `SessionForm`
 - `/sign up`
-  * SessionForm
+  * `SessionForm`
 - `/user/library`
-  * GameLibrary
+  * `GameLibrary`
