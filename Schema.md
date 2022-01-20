@@ -10,7 +10,7 @@
 - index on `username, unique: true`
 - index on `session_token`, unique: true
 - `has_one cart`
-- 'has_one game_library`
+- `has_one game_library`
 - `has_many reviews`
 
 `games`
